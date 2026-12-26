@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Chikage0o0's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 4112, Total Commits  : 8268, Total PRs: 76, Total Issues: 49, Contributed to (last year): 30</desc>
+        <desc id="descId">Total Stars Earned: 4112, Total Commits  : 8272, Total PRs: 76, Total Issues: 49, Contributed to (last year): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 52.28692899631679;
+        stroke-dashoffset: 52.286552763965595;
       }
     }
   
